@@ -1,83 +1,85 @@
-# Design System Inspired by Watch Dogs (ctOS)
+# Design System Inspired by Watch Dogs 2 (DedSec)
 
 > Category: Themed & Unique
-> Surveillance-grade hacker interface: live data overlays, HUD framing, and decisive single-action controls for an open, connected city.
+> Vibrant hacktivist-collective interface: street-art energy, glitch accents, and bold one-tap actions for a playful, open Bay Area network.
 
 ## 1. Visual Theme & Atmosphere
 
-A ctOS-style operator console. The city is a network and the user is the operator: dark surfaces, scanning overlays, profile cards, and signal-driven accents. Information feels intercepted in real time — present it with restraint, clarity, and the cold confidence of a system that already knows.
+A DedSec hacktivist console with San Francisco street energy. Where ctOS is cold corporate surveillance, this is the counterculture answer: bright, irreverent, sticker-and-spray-paint maker culture turned against the system. Daylight surfaces, saturated neon, glitch art, and the DedSec skull. The interface feels human, playful, and rebellious — tech as protest, not control.
 
-- Visual style: dark, technical, cyber-surveillance
-- Color stance: deep neutral base with high-signal accents
-- Design intent: Keep outputs recognizable to the ctOS / hacker-HUD style family while preserving usability, contrast, and readability.
+- Visual style: vibrant, urban, glitch-pop, hacktivist
+- Color stance: light base with bold high-saturation neon accents
+- Design intent: Keep outputs recognizable to the DedSec / street-art style family while preserving usability, contrast, and readability.
 
 ## 2. Color
 
-- Primary: #00E5FF — ctOS signal cyan. Use for active state, scan lines, and primary CTAs.
-- Secondary: #0A84FF — Deep network blue for links, secondary emphasis, and selection.
-- Success: #39FF14 — Access-granted green. Connection established, profile cleared.
-- Warning: #FFB000 — Amber alert. Trace in progress, partial signal, caution.
-- Danger: #FF0033 — Access-denied / hostile red. Failed hacks, threats, destructive actions.
-- Surface: #0B0F14 — Near-black console base for large backgrounds.
-- Elevated: #131A22 — Raised cards, panels, and HUD modules above the base surface.
-- Text: #E6F1FF — Cool off-white for body copy on dark surfaces.
-- Muted: #6B7A8D — Slate gray for metadata, timestamps, and secondary labels.
-- Grid line: #1E2A36 — Hairline borders, dividers, and the background scan grid.
+- Primary: #FF0066 — DedSec magenta. Primary CTAs, brand marks, the spray-paint signal.
+- Secondary: #00E0C6 — Electric teal for links, secondary emphasis, and selection.
+- Accent: #C724FF — Glitch violet for highlights, decals, and interactive flourishes.
+- Success: #7CFF00 — Hacktivist lime. Operation complete, network breached, all clear.
+- Warning: #FFC400 — Caution yellow. Detection rising, partial progress.
+- Danger: #FF2D2D — Alert red. Failed op, hostile detection, destructive actions.
+- Surface: #F4F4F2 — Bright off-white concrete base for large backgrounds and cards.
+- Ink: #0E0E10 — Near-black spray ink for body copy and high-contrast type.
+- Elevated: #FFFFFF — Pure white for raised cards and panels above the base.
+- Muted: #6E6E78 — Concrete gray for metadata, captions, and secondary labels.
 
-- Favor Primary (#00E5FF) as the single interaction signal; do not dilute it across passive elements.
-- Use Surface (#0B0F14) and Elevated (#131A22) to build depth instead of heavy shadows.
-- Keep body copy on Text (#E6F1FF); reserve Muted (#6B7A8D) for supporting metadata only.
-- Status colors (green/amber/red) are reserved for system states — never decorative.
+- Favor Primary (#FF0066) as the lead brand and action signal; pair sparingly with Accent (#C724FF) and Secondary (#00E0C6).
+- Use Surface (#F4F4F2) and Elevated (#FFFFFF) for clean, daylight composition; let neon do the shouting.
+- Keep body copy on Ink (#0E0E10); reserve Muted (#6E6E78) for supporting metadata only.
+- A dark variant is allowed (swap Surface→#0E0E10, Ink→#F4F4F2) for "night op" screens — neon accents stay identical.
+- Status colors (lime/yellow/red) are reserved for system states — never decorative.
 
 ## 3. Typography
 
 - Scale: 12/14/16/20/28/40/56
-- Families: primary=Rajdhani, display=Orbitron, mono=JetBrains Mono
-- Weights: 300, 400, 500, 600, 700
-- Display and headings carry the techno-surveillance personality (condensed, geometric, uppercase-friendly).
-- Body text optimizes scanability and high contrast on dark surfaces.
-- Use mono (JetBrains Mono) for data readouts, IDs, coordinates, timestamps, and code — anything "machine-emitted".
+- Families: primary=Inter, display=Archivo Black, mono=Space Mono
+- Weights: 400, 500, 600, 700, 900
+- Display (Archivo Black) carries the bold street-poster personality — heavy, uppercase, sticker-like.
+- Body text (Inter) optimizes scanability and contrast on bright surfaces.
+- Use mono (Space Mono) for data readouts, IDs, hashes, coordinates, and code — the "machine voice".
+- Glitch/offset and halftone treatments are reserved for display headlines, never body copy.
 
 ## 4. Spacing & Grid
 
-- Spacing scale: 8pt baseline grid (4pt allowed for dense HUD readouts)
-- Keep a strict vertical rhythm; the interface should feel engineered, not arranged.
-- Align modules to a predictable grid so panels read like instruments on a console.
-- A subtle background grid (Grid line #1E2A36) may reinforce the "map / data plane" metaphor — keep it low-contrast.
+- Spacing scale: 8pt baseline grid (4pt allowed for dense readouts and chips)
+- Keep vertical rhythm consistent, but compositions can feel layered like a poster wall.
+- Align core modules to a predictable grid; controlled overlap and angled stickers are allowed as accents.
+- Whitespace stays generous so saturated neon never overwhelms the layout.
 
 ## 5. Layout & Composition
 
-- Frame content in HUD-style panels: header label → live data → primary action.
-- Keep hierarchy unmistakable; the operator should never hunt for the next move.
-- Use whitespace and hairline grid lines (#1E2A36) to separate concerns before adding fills or glows.
-- Corner ticks, thin brackets, and label chips are acceptable framing devices — use them sparingly and consistently.
+- Frame content in bold cards: heavy headline → support text → primary action.
+- Keep hierarchy loud and obvious; the lead action should read from across the room.
+- Use whitespace and color blocks to separate concerns before adding borders.
+- Sticker/decal motifs, tape, and the DedSec skull are acceptable accents — use them sparingly and intentionally.
 
 ## 6. Components
 
-- Buttons: primary action uses Primary (#00E5FF) with a faint glow on hover; secondary actions stay neutral (Elevated fill, Muted text).
-- Inputs: dark fields with a Primary focus-visible ring, monospace values where data is machine-like, and explicit Danger (#FF0033) error states.
-- Cards / panels: consistent radii, 1px Grid-line borders, Elevated background, and a restrained elevation strategy.
-- Status badges: pill chips using Success / Warning / Danger to mirror connection and trace states.
-- Data readouts: monospace, right-aligned numerics, Muted labels above bright values.
+- Buttons: primary action uses Primary (#FF0066) with a crisp active press; secondary actions stay neutral (Elevated fill, Ink text, subtle border).
+- Inputs: light fields with a Primary focus-visible ring, clear labels, mono values where data is machine-like, explicit Danger (#FF2D2D) error states.
+- Cards / panels: consistent radii, generous padding, Elevated background, and bold color-block headers over heavy shadows.
+- Status badges: bright pill chips using Success / Warning / Danger to mirror operation states.
+- Tags / stickers: neon chips with strong fills for categories and labels — keep contrast accessible.
 
 ## 7. Motion & Interaction
 
-- Use Primary (#00E5FF) as the interaction signal — scan-line sweeps, focus rings, and progress.
-- Default to short, purposeful transitions (150–250ms) with stable easing; a single glitch/flicker accent is allowed on reveal, never on repeat.
+- Use Primary (#FF0066) as the interaction signal — fast spray-on reveals, focus rings, and progress.
+- Default to short, snappy transitions (150–250ms) with energetic easing; a single glitch/RGB-split accent is allowed on reveal, never on repeat.
 - Make hover, focus-visible, active, disabled, and loading states explicit and distinct.
-- Loading reads as a "scan" or "trace" (linear progress, ticking readout) rather than a generic spinner.
+- Loading reads as a "hack in progress" (linear progress, scrambling text) rather than a generic spinner.
 
 ## 8. Voice & Brand
 
-- Tone: terse, technical, operator-grade — "Access granted", "Trace complete", "Profile updated".
-- Keep microcopy action-oriented and literal; the system reports facts, it does not chat.
-- Preserve the ctOS identity in headlines and section labels while keeping UI labels unambiguous.
+- Tone: playful, irreverent, confident — hacktivist with a grin. "Hack the planet", "We're in", "System owned".
+- Keep microcopy action-oriented and human; the brand has attitude but UI labels stay literal and clear.
+- Preserve the DedSec identity in headlines and section labels while keeping controls unambiguous.
 
 ## 9. Anti-patterns
 
 - Do not introduce off-palette colors when an existing token solves the problem.
-- Do not spread Primary cyan across passive elements — it must stay the signal of action and state.
-- Do not over-glitch: flicker and scan effects must never reduce readability or trigger discomfort.
+- Do not let multiple neons fight at once — Primary leads, others support.
+- Do not over-glitch: RGB-split and scramble effects must never reduce readability or trigger discomfort.
 - Do not flatten hierarchy by using one type size/weight for everything.
-- Do not mix unrelated visual metaphors (no soft/organic UI inside the console).
-- Do not use status colors decoratively — green/amber/red always mean something.
+- Do not mix unrelated visual metaphors (no cold corporate-console UI inside the DedSec world).
+- Do not use status colors decoratively — lime/yellow/red always mean something.
